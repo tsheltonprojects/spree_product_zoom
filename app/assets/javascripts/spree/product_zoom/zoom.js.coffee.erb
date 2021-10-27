@@ -22,13 +22,18 @@ add_image_handlers = ->
   ($ 'img.zoom-click').on 'click', (event) ->
     index = ($ '#main-image').data 'index'
     index = 0 if !index?
-    ($ '.fancybox')[index].click()
+    setTimeout( () ->
+       ($ '.fancybox')[index].click()
+    , 1 );
     event.preventDefault()
 
   ($ 'img.click-to-zoom').on 'click', (event) ->
     index = ($ '#main-image').data 'index'
     index = 0 if !index?
-    ($ '.fancybox')[index].click()
+    setTimeout( () ->
+       ($ '.fancybox')[index].click()
+    , 1 );
+
     event.preventDefault()
 
 show_variant_images = (variant_id) ->
